@@ -1,0 +1,76 @@
+{
+  "defaultPhoto": "VM_0018",
+  "photos": [
+    {
+      "id": "VM_0018",
+      "title": "Pohled přes ploché střechy",
+      "before": "VM_0018-pred-nahled.bin",
+      "beforeDownload": "VM_0018-pred-plne.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "VM_0018-po-1-nahled.bin",
+          "download": "VM_0018-po-1-plne.bin"
+        }
+      ],
+      "thumbnail": "VM_0018-nahled-1.bin"
+    },
+    {
+      "id": "VM_0019",
+      "title": "Čelní pohled na halu",
+      "before": "VM_0019-pred-nahled.bin",
+      "beforeDownload": "VM_0019-pred-plne.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "VM_0019-po-1-nahled.bin",
+          "download": "VM_0019-po-1-plne.bin"
+        }
+      ],
+      "thumbnail": "VM_0019-nahled-1.bin"
+    },
+    {
+      "id": "VM_0020",
+      "title": "Hala a parkoviště",
+      "before": "VM_0020-pred-nahled.bin",
+      "beforeDownload": "VM_0020-pred-plne.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "VM_0020-po-1-nahled.bin",
+          "download": "VM_0020-po-1-plne.bin"
+        }
+      ],
+      "thumbnail": "VM_0020-nahled-1.bin"
+    },
+    {
+      "id": "VM_0021",
+      "title": "Budova v širším okolí",
+      "before": "VM_0021-pred-nahled.bin",
+      "beforeDownload": "VM_0021-pred-plne.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "VM_0021-po-1-nahled.bin",
+          "download": "VM_0021-po-1-plne.bin"
+        }
+      ],
+      "thumbnail": "VM_0021-nahled-1.bin"
+    },
+    {
+      "id": "VM_0022",
+      "title": "Boční pohled na areál",
+      "before": "VM_0022-pred-nahled.bin",
+      "beforeDownload": "VM_0022-pred-plne.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "VM_0022-po-1-nahled.bin",
+          "download": "VM_0022-po-1-plne.bin"
+        }
+      ],
+      "thumbnail": "VM_0022-nahled-1.bin"
+    }
+  ],
+  "sampleId": "sada-f0987553449c4a54"
+}
