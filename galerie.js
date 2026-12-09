@@ -29,7 +29,8 @@ function message(text, error = false) {
 async function photo(file) {
   if (!cache.has(file)) {
     const request = (async () => {
-      const response = await fetch('media/' + encodeURIComponent(file));
+      const base = file.endsWith('-dji.bin') ? manifest.fullMediaBase : 'media/';
+      const response = await fetch(base + encodeURIComponent(file), { credentials: 'omit' });
       if (!response.ok) throw Error('Soubor se nepodařilo načíst.');
       const bytes = new Uint8Array(await response.arrayBuffer());
       const clear = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: bytes.subarray(0, 12), additionalData: encoder.encode(file) }, mediaKey, bytes.subarray(12));
@@ -237,7 +238,7 @@ function syncControls() {
   if (!active) return;
   const locked = loading || sending;
   const sampleAccepted = approved(manifest.sampleId, 1);
-  el('sample').hidden = false;
+  el('sample').hidden = Boolean(manifest.completed);
   el('sample-approve').hidden = notesReady && sampleAccepted;
   el('sample-approve').disabled = locked || !notesReady;
   el('sample-revoke').hidden = !notesReady || !sampleAccepted;
@@ -493,7 +494,7 @@ async function showSlide(selection, number) {
     el('compare-help').textContent = afterFile ? 'Posuňte čáru pro porovnání.' : 'Zobrazen je originál.';
     el('download').href = after;
     el('download').dataset.file = afterFile ? (entry.versions.find(v => v.revision === number).download || afterFile) : (entry.beforeDownload || entry.before);
-    el('download').download = active.id + (afterFile ? '_upr' + (number > 1 ? '_v' + number : '') : '') + '.jpg';
+    el('download').download = number === 0 && entry.originalName ? entry.originalName : number === latest(entry) && entry.finalName ? entry.finalName : active.id + (afterFile ? '_upr_v' + number : '') + '.jpg';
     el('download').hidden = false;
     el('access').hidden = true;
     el('gallery-nav').hidden = el('workspace').hidden = false;
@@ -578,9 +579,14 @@ async function start() {
         document.body.append(link);
         link.click();
         link.remove();
+        if (file.endsWith('-dji.bin')) {
+          cache.delete(file);
+          const objectUrl = link.href;
+          setTimeout(() => URL.revokeObjectURL(objectUrl), 60000);
+        }
       } catch { message('JPG se nepodařilo stáhnout. Zkuste to znovu.', true); }
     });
-    const entry = manifest.photos.find(photo => photo.id === manifest.defaultPhoto);
+    const entry = manifest.completed ? manifest.photos[0] : manifest.photos.find(photo => photo.id === manifest.defaultPhoto);
     if (!await showSlide(entry)) throw Error();
     await loadNotes();
     window.addEventListener('focus', refresh);
