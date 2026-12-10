@@ -513,7 +513,7 @@ async function showSlide(selection, number) {
     pendingId = draft?.point && !draft?.points ? null : draft?.id || null;
     highlighted = null;
     el('before').src = before;
-    el('before').alt = active.title + ' · před úpravou';
+    el('before').alt = active.title + ' · původní zimní snímek z dronu';
     el('before').hidden = !afterFile;
     el('after').src = after;
     el('after').alt = active.title + (afterFile ? ' · po úpravě' : ' · originál');
@@ -527,7 +527,8 @@ async function showSlide(selection, number) {
     el('access').hidden = true;
     el('gallery-nav').hidden = el('workspace').hidden = false;
     selectionMode(false);
-    split(33);
+    el('rightTag').textContent = number === latest(entry) ? 'Po úpravě' : versionName(number);
+    split(50);
     markActive();
     setVersions();
     renderPointDrafts();

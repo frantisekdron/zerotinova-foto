@@ -454,6 +454,12 @@
           "revision": 1,
           "image": "VM_0034-po-1-nahled.bin",
           "download": "VM_0034-po-1-dji.bin"
+        },
+        {
+          "revision": 2,
+          "feedbackEmail": "honza@frantisekdron.cz",
+          "image": "VM_0034-po-2-nahled.bin",
+          "download": "VM_0034-po-2-dji.bin"
         }
       ],
       "title": "Pohled na západ · 30,5 m nad vzletem",
@@ -461,7 +467,7 @@
       "beforeDownload": "VM_0034-pred-dji.bin",
       "originalName": "DJI_20261207131244_0034_D.JPG",
       "finalName": "26_DJI_20261207131244_0034_D_upr.jpg",
-      "thumbnail": "VM_0034-nahled-1.bin"
+      "thumbnail": "VM_0034-nahled-2.bin"
     },
     {
       "id": "VM_0039",
@@ -470,6 +476,12 @@
           "revision": 1,
           "image": "VM_0039-po-1-nahled.bin",
           "download": "VM_0039-po-1-dji.bin"
+        },
+        {
+          "revision": 2,
+          "feedbackEmail": "honza@frantisekdron.cz",
+          "image": "VM_0039-po-2-nahled.bin",
+          "download": "VM_0039-po-2-dji.bin"
         }
       ],
       "title": "Pohled na jihozápad · 30,5 m nad vzletem",
@@ -477,7 +489,7 @@
       "beforeDownload": "VM_0039-pred-dji.bin",
       "originalName": "DJI_20261207131308_0039_D.JPG",
       "finalName": "27_DJI_20261207131308_0039_D_upr.jpg",
-      "thumbnail": "VM_0039-nahled-1.bin"
+      "thumbnail": "VM_0039-nahled-2.bin"
     },
     {
       "id": "VM_0019",
@@ -629,6 +641,12 @@
           "revision": 1,
           "image": "VM_0028-po-1-nahled.bin",
           "download": "VM_0028-po-1-dji.bin"
+        },
+        {
+          "revision": 2,
+          "feedbackEmail": "honza@frantisekdron.cz",
+          "image": "VM_0028-po-2-nahled.bin",
+          "download": "VM_0028-po-2-dji.bin"
         }
       ],
       "title": "Pohled na sever · 30,5 m nad vzletem",
@@ -636,7 +654,7 @@
       "beforeDownload": "VM_0028-pred-dji.bin",
       "originalName": "DJI_20261207131215_0028_D.JPG",
       "finalName": "36_DJI_20261207131215_0028_D_upr.jpg",
-      "thumbnail": "VM_0028-nahled-1.bin"
+      "thumbnail": "VM_0028-nahled-2.bin"
     },
     {
       "id": "VM_0030",
@@ -645,6 +663,12 @@
           "revision": 1,
           "image": "VM_0030-po-1-nahled.bin",
           "download": "VM_0030-po-1-dji.bin"
+        },
+        {
+          "revision": 2,
+          "feedbackEmail": "honza@frantisekdron.cz",
+          "image": "VM_0030-po-2-nahled.bin",
+          "download": "VM_0030-po-2-dji.bin"
         }
       ],
       "title": "Pohled na severozápad · 30,5 m nad vzletem",
@@ -652,7 +676,7 @@
       "beforeDownload": "VM_0030-pred-dji.bin",
       "originalName": "DJI_20261207131226_0030_D.JPG",
       "finalName": "37_DJI_20261207131226_0030_D_upr.jpg",
-      "thumbnail": "VM_0030-nahled-1.bin"
+      "thumbnail": "VM_0030-nahled-2.bin"
     },
     {
       "id": "VM_0031",
@@ -661,6 +685,12 @@
           "revision": 1,
           "image": "VM_0031-po-1-nahled.bin",
           "download": "VM_0031-po-1-dji.bin"
+        },
+        {
+          "revision": 2,
+          "feedbackEmail": "honza@frantisekdron.cz",
+          "image": "VM_0031-po-2-nahled.bin",
+          "download": "VM_0031-po-2-dji.bin"
         }
       ],
       "title": "Pohled na severozápad · 30,5 m nad vzletem",
@@ -668,7 +698,7 @@
       "beforeDownload": "VM_0031-pred-dji.bin",
       "originalName": "DJI_20261207131230_0031_D.JPG",
       "finalName": "38_DJI_20261207131230_0031_D_upr.jpg",
-      "thumbnail": "VM_0031-nahled-1.bin"
+      "thumbnail": "VM_0031-nahled-2.bin"
     },
     {
       "id": "VM_0033",
@@ -677,6 +707,12 @@
           "revision": 1,
           "image": "VM_0033-po-1-nahled.bin",
           "download": "VM_0033-po-1-dji.bin"
+        },
+        {
+          "revision": 2,
+          "feedbackEmail": "honza@frantisekdron.cz",
+          "image": "VM_0033-po-2-nahled.bin",
+          "download": "VM_0033-po-2-dji.bin"
         }
       ],
       "title": "Pohled na severozápad · 30,5 m nad vzletem",
@@ -684,7 +720,7 @@
       "beforeDownload": "VM_0033-pred-dji.bin",
       "originalName": "DJI_20261207131239_0033_D.JPG",
       "finalName": "39_DJI_20261207131239_0033_D_upr.jpg",
-      "thumbnail": "VM_0033-nahled-1.bin"
+      "thumbnail": "VM_0033-nahled-2.bin"
     },
     {
       "id": "VM_0036",
@@ -693,6 +729,12 @@
           "revision": 1,
           "image": "VM_0036-po-1-nahled.bin",
           "download": "VM_0036-po-1-dji.bin"
+        },
+        {
+          "revision": 2,
+          "feedbackEmail": "honza@frantisekdron.cz",
+          "image": "VM_0036-po-2-nahled.bin",
+          "download": "VM_0036-po-2-dji.bin"
         }
       ],
       "title": "Pohled na západ · 30,5 m nad vzletem",
@@ -700,7 +742,7 @@
       "beforeDownload": "VM_0036-pred-dji.bin",
       "originalName": "DJI_20261207131255_0036_D.JPG",
       "finalName": "40_DJI_20261207131255_0036_D_upr.jpg",
-      "thumbnail": "VM_0036-nahled-1.bin"
+      "thumbnail": "VM_0036-nahled-2.bin"
     },
     {
       "id": "VM_0038",
@@ -709,6 +751,12 @@
           "revision": 1,
           "image": "VM_0038-po-1-nahled.bin",
           "download": "VM_0038-po-1-dji.bin"
+        },
+        {
+          "revision": 2,
+          "feedbackEmail": "honza@frantisekdron.cz",
+          "image": "VM_0038-po-2-nahled.bin",
+          "download": "VM_0038-po-2-dji.bin"
         }
       ],
       "title": "Pohled na jihozápad · 30,5 m nad vzletem",
@@ -716,7 +764,7 @@
       "beforeDownload": "VM_0038-pred-dji.bin",
       "originalName": "DJI_20261207131304_0038_D.JPG",
       "finalName": "41_DJI_20261207131304_0038_D_upr.jpg",
-      "thumbnail": "VM_0038-nahled-1.bin"
+      "thumbnail": "VM_0038-nahled-2.bin"
     },
     {
       "id": "VM_0041",
@@ -917,6 +965,12 @@
           "revision": 1,
           "image": "VM_0071-po-1-nahled.bin",
           "download": "VM_0071-po-1-dji.bin"
+        },
+        {
+          "revision": 2,
+          "feedbackEmail": "honza@frantisekdron.cz",
+          "image": "VM_0071-po-2-nahled.bin",
+          "download": "VM_0071-po-2-dji.bin"
         }
       ],
       "title": "Pohled na východ · 39,6 m nad vzletem",
@@ -924,7 +978,7 @@
       "beforeDownload": "VM_0071-pred-dji.bin",
       "originalName": "DJI_20261207132103_0071_D.JPG",
       "finalName": "54_DJI_20261207132103_0071_D_upr.jpg",
-      "thumbnail": "VM_0071-nahled-1.bin"
+      "thumbnail": "VM_0071-nahled-2.bin"
     },
     {
       "id": "VM_0072",
@@ -933,6 +987,12 @@
           "revision": 1,
           "image": "VM_0072-po-1-nahled.bin",
           "download": "VM_0072-po-1-dji.bin"
+        },
+        {
+          "revision": 2,
+          "feedbackEmail": "honza@frantisekdron.cz",
+          "image": "VM_0072-po-2-nahled.bin",
+          "download": "VM_0072-po-2-dji.bin"
         }
       ],
       "title": "Pohled na severovýchod · 39,5 m nad vzletem",
@@ -940,10 +1000,10 @@
       "beforeDownload": "VM_0072-pred-dji.bin",
       "originalName": "DJI_20261207132141_0072_D.JPG",
       "finalName": "55_DJI_20261207132141_0072_D_upr.jpg",
-      "thumbnail": "VM_0072-nahled-1.bin"
+      "thumbnail": "VM_0072-nahled-2.bin"
     }
   ],
   "sampleId": "sada-f0987553449c4a54",
   "completed": true,
-  "fullMediaBase": "https://raw.githubusercontent.com/frantisekdron/zerotinova-foto/ec2b2919e4d13dfddefdc1f71440b48b8afd3e46/"
+  "fullMediaBase": "https://raw.githubusercontent.com/frantisekdron/zerotinova-foto/c6d494a151f142b845ee5125287b51baec7bb11a/"
 }
