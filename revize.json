@@ -8,6 +8,11 @@
           "revision": 1,
           "image": "VM_0067-po-1-nahled.bin",
           "download": "VM_0067-po-1-dji.bin"
+        },
+        {
+          "revision": 2,
+          "image": "VM_0067-po-2-nahled.bin",
+          "download": "VM_0067-po-2-dji.bin"
         }
       ],
       "title": "Pohled na jih · 50,3 m nad vzletem",
@@ -15,7 +20,7 @@
       "beforeDownload": "VM_0067-pred-dji.bin",
       "originalName": "DJI_20261207131825_0067_D.JPG",
       "finalName": "01_DJI_20261207131825_0067_D_upr.jpg",
-      "thumbnail": "VM_0067-nahled-1.bin"
+      "thumbnail": "VM_0067-nahled-2.bin"
     },
     {
       "id": "VM_0022",
@@ -45,6 +50,11 @@
           "revision": 1,
           "image": "VM_0035-po-1-nahled.bin",
           "download": "VM_0035-po-1-dji.bin"
+        },
+        {
+          "revision": 2,
+          "image": "VM_0035-po-2-nahled.bin",
+          "download": "VM_0035-po-2-dji.bin"
         }
       ],
       "title": "Pohled na západ · 30,5 m nad vzletem",
@@ -52,7 +62,7 @@
       "beforeDownload": "VM_0035-pred-dji.bin",
       "originalName": "DJI_20261207131248_0035_D.JPG",
       "finalName": "03_DJI_20261207131248_0035_D_upr.jpg",
-      "thumbnail": "VM_0035-nahled-1.bin"
+      "thumbnail": "VM_0035-nahled-2.bin"
     },
     {
       "id": "VM_0044",
@@ -109,6 +119,11 @@
           "revision": 1,
           "image": "VM_0040-po-1-nahled.bin",
           "download": "VM_0040-po-1-dji.bin"
+        },
+        {
+          "revision": 2,
+          "image": "VM_0040-po-2-nahled.bin",
+          "download": "VM_0040-po-2-dji.bin"
         }
       ],
       "title": "Pohled na jih · 30,5 m nad vzletem",
@@ -116,7 +131,7 @@
       "beforeDownload": "VM_0040-pred-dji.bin",
       "originalName": "DJI_20261207131314_0040_D.JPG",
       "finalName": "07_DJI_20261207131314_0040_D_upr.jpg",
-      "thumbnail": "VM_0040-nahled-1.bin"
+      "thumbnail": "VM_0040-nahled-2.bin"
     },
     {
       "id": "VM_0046",
@@ -141,6 +156,11 @@
           "revision": 1,
           "image": "VM_0032-po-1-nahled.bin",
           "download": "VM_0032-po-1-dji.bin"
+        },
+        {
+          "revision": 2,
+          "image": "VM_0032-po-2-nahled.bin",
+          "download": "VM_0032-po-2-dji.bin"
         }
       ],
       "title": "Pohled na severozápad · 30,5 m nad vzletem",
@@ -148,7 +168,7 @@
       "beforeDownload": "VM_0032-pred-dji.bin",
       "originalName": "DJI_20261207131234_0032_D.JPG",
       "finalName": "09_DJI_20261207131234_0032_D_upr.jpg",
-      "thumbnail": "VM_0032-nahled-1.bin"
+      "thumbnail": "VM_0032-nahled-2.bin"
     },
     {
       "id": "VM_0066",
@@ -210,6 +230,11 @@
           "revision": 1,
           "image": "VM_0029-po-1-nahled.bin",
           "download": "VM_0029-po-1-dji.bin"
+        },
+        {
+          "revision": 2,
+          "image": "VM_0029-po-2-nahled.bin",
+          "download": "VM_0029-po-2-dji.bin"
         }
       ],
       "title": "Pohled na sever · 30,5 m nad vzletem",
@@ -217,7 +242,7 @@
       "beforeDownload": "VM_0029-pred-dji.bin",
       "originalName": "DJI_20261207131220_0029_D.JPG",
       "finalName": "13_DJI_20261207131220_0029_D_upr.jpg",
-      "thumbnail": "VM_0029-nahled-1.bin"
+      "thumbnail": "VM_0029-nahled-2.bin"
     },
     {
       "id": "VM_0042",
@@ -226,6 +251,11 @@
           "revision": 1,
           "image": "VM_0042-po-1-nahled.bin",
           "download": "VM_0042-po-1-dji.bin"
+        },
+        {
+          "revision": 2,
+          "image": "VM_0042-po-2-nahled.bin",
+          "download": "VM_0042-po-2-dji.bin"
         }
       ],
       "title": "Pohled na jih · 30,5 m nad vzletem",
@@ -233,7 +263,7 @@
       "beforeDownload": "VM_0042-pred-dji.bin",
       "originalName": "DJI_20261207131324_0042_D.JPG",
       "finalName": "14_DJI_20261207131324_0042_D_upr.jpg",
-      "thumbnail": "VM_0042-nahled-1.bin"
+      "thumbnail": "VM_0042-nahled-2.bin"
     },
     {
       "id": "VM_0024",
@@ -909,5 +939,5 @@
   ],
   "sampleId": "sada-f0987553449c4a54",
   "completed": true,
-  "fullMediaBase": "https://raw.githubusercontent.com/frantisekdron/zerotinova-foto/677f603cbaef60747355080f9089b0af688019ac/"
+  "fullMediaBase": "https://raw.githubusercontent.com/frantisekdron/zerotinova-foto/ec2b2919e4d13dfddefdc1f71440b48b8afd3e46/"
 }
