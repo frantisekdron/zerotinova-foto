@@ -12,7 +12,8 @@
         {
           "revision": 2,
           "image": "VM_0067-po-2-nahled.bin",
-          "download": "VM_0067-po-2-dji.bin"
+          "download": "VM_0067-po-2-dji.bin",
+          "feedbackEmail": "honza@frantisekdron.cz"
         }
       ],
       "title": "Pohled na jih · 50,3 m nad vzletem",
@@ -54,7 +55,8 @@
         {
           "revision": 2,
           "image": "VM_0035-po-2-nahled.bin",
-          "download": "VM_0035-po-2-dji.bin"
+          "download": "VM_0035-po-2-dji.bin",
+          "feedbackEmail": "honza@frantisekdron.cz"
         }
       ],
       "title": "Pohled na západ · 30,5 m nad vzletem",
@@ -123,7 +125,8 @@
         {
           "revision": 2,
           "image": "VM_0040-po-2-nahled.bin",
-          "download": "VM_0040-po-2-dji.bin"
+          "download": "VM_0040-po-2-dji.bin",
+          "feedbackEmail": "honza@frantisekdron.cz"
         }
       ],
       "title": "Pohled na jih · 30,5 m nad vzletem",
@@ -160,7 +163,8 @@
         {
           "revision": 2,
           "image": "VM_0032-po-2-nahled.bin",
-          "download": "VM_0032-po-2-dji.bin"
+          "download": "VM_0032-po-2-dji.bin",
+          "feedbackEmail": "honza@frantisekdron.cz"
         }
       ],
       "title": "Pohled na severozápad · 30,5 m nad vzletem",
@@ -234,7 +238,8 @@
         {
           "revision": 2,
           "image": "VM_0029-po-2-nahled.bin",
-          "download": "VM_0029-po-2-dji.bin"
+          "download": "VM_0029-po-2-dji.bin",
+          "feedbackEmail": "honza@frantisekdron.cz"
         }
       ],
       "title": "Pohled na sever · 30,5 m nad vzletem",
@@ -255,7 +260,8 @@
         {
           "revision": 2,
           "image": "VM_0042-po-2-nahled.bin",
-          "download": "VM_0042-po-2-dji.bin"
+          "download": "VM_0042-po-2-dji.bin",
+          "feedbackEmail": "honza@frantisekdron.cz"
         }
       ],
       "title": "Pohled na jih · 30,5 m nad vzletem",

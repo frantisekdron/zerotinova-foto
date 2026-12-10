@@ -106,6 +106,19 @@ function drawPoints() {
   }));
 }
 
+function feedbackEmail() {
+  return active?.versions.find(entry => entry.revision === version)?.feedbackEmail;
+}
+
+function prepareFeedbackEmail(lines) {
+  const subject = 'Žerotínova · ' + active.finalName.slice(0, 2) + ' · ' + active.id + ' · verze ' + version;
+  const body = ['Dobrý den,', '', ...lines].join('\n');
+  const link = document.createElement('a');
+  link.href = 'mailto:' + feedbackEmail() + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+  link.click();
+  message('Zprávu odešlete ze své e-mailové aplikace.');
+}
+
 function updatePointLabels() {
   const offset = numberedPoints().length;
   for (const [index, badge] of Array.from(el('point-drafts').querySelectorAll('.point-badge')).entries()) {
@@ -113,6 +126,7 @@ function updatePointLabels() {
   }
   el('submit-label').textContent = draftPoints.length + Number(Boolean(el('text').value.trim())) > 1
     ? 'Odeslat připomínky' : 'Odeslat připomínku';
+  if (feedbackEmail()) el('submit-label').textContent = 'Připravit e-mail s připomínkou';
   drawPoints();
 }
 
@@ -251,10 +265,13 @@ function syncControls() {
   el('next').disabled = locked || manifest.photos.at(-1).id === active.id;
   for (const id of ['submit', 'text', 'point', 'versions', 'unapprove']) el(id).disabled = locked;
   for (const field of el('point-drafts').querySelectorAll('textarea, button')) field.disabled = locked;
-  el('approve').disabled = locked || !notesReady || accepted;
+  const email = feedbackEmail();
+  el('email-notice').hidden = !email;
+  el('approve').disabled = locked || (!email && !notesReady) || accepted;
   el('approve').setAttribute('aria-pressed', String(accepted));
   el('approve-label').textContent = accepted ? 'OK · Schváleno' : 'OK · Schválit fotku';
-  el('unapprove').hidden = !accepted || !notesReady;
+  if (email) el('approve-label').textContent = 'Připravit souhlas e-mailem';
+  el('unapprove').hidden = Boolean(email) || !accepted || !notesReady;
 }
 
 function showRecords() {
@@ -300,6 +317,10 @@ async function loadNotes() {
 el('retry').addEventListener('click', loadNotes);
 
 async function setApproval(accept, fromText = false) {
+  if (feedbackEmail() && !loading && !sending && accept) {
+    prepareFeedbackEmail(['schvaluji fotografii ' + active.id + ' ve verzi ' + version + '.']);
+    return;
+  }
   if (loading || sending || !notesReady) {
     if (!notesReady) message('Schválení teď nelze ověřit. Zkuste načíst přehled znovu.', true);
     return;
@@ -372,6 +393,13 @@ el('form').addEventListener('submit', async event => {
   if (confirm) {
     message('OK schvaluje celou fotku. Nejdřív odešlete připomínky k bodům.', true);
     el('text').focus();
+    return;
+  }
+  if (feedbackEmail()) {
+    const lines = draftPoints.map((entry, index) =>
+      'Bod ' + (numberedPoints().length + index + 1) + ' (' + entry.point.x / 10 + ' % zleva, ' + entry.point.y / 10 + ' % shora) · ' + entry.text.trim());
+    if (text) lines.unshift(text);
+    prepareFeedbackEmail(lines);
     return;
   }
   if (text) pendingId ||= crypto.randomUUID();
