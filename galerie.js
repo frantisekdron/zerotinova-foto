@@ -1,14 +1,31 @@
 const el = id => document.getElementById(id);
 const config = window.galleryConfig;
 const api = config.api;
-document.title = config.title + ' · Schválení fotografií';
+const project = config.projects.find(p => p.id === new URLSearchParams(location.search).get('zakazka')) || config.projects[0];
+document.title = project.name + ' · ' + project.city + ' · Schválení fotografií';
+document.querySelector('.location').textContent = project.city;
+document.querySelector('h1').textContent = project.name;
+document.querySelector('.intro').textContent = project.intro;
+el('leftTag').textContent = project.beforeLabel;
+document.querySelector('.history').hidden = Boolean(project.feedbackEmail);
+for (const item of config.projects) {
+  const url = new URL(location.pathname, location.origin);
+  if (item !== config.projects[0]) url.searchParams.set('zakazka', item.id);
+  url.hash = location.hash;
+  const link = document.createElement('a');
+  link.href = url.href;
+  link.textContent = item.city + ' · ' + item.label;
+  if (item === project) link.setAttribute('aria-current', 'page');
+  el('project-links').append(link);
+}
+el('projects').hidden = config.projects.length < 2;
 
 const encoder = new TextEncoder();
 const secret = new URLSearchParams(location.hash.slice(1)).get('k') || '';
 const cache = new Map();
 const thumbnails = new Map();
 const stateNames = { new: 'Přijato', done: 'Hotovo', question: 'K upřesnění', approved: 'Schváleno' };
-const draftKey = 'foto-upravy:' + config.slug + ':' + location.pathname + ':draft';
+const draftKey = 'foto-upravy:' + config.slug + (project === config.projects[0] ? '' : ':' + project.id) + ':' + location.pathname + ':draft';
 let mediaKey, token, manifest, active, version, pendingId;
 let draftPoints = [], highlighted = null, selecting = false, loading = false, sending = false;
 let records = [], notesReady = false, notesError = false, notesRequest = 0, refreshing = false;
@@ -107,11 +124,11 @@ function drawPoints() {
 }
 
 function feedbackEmail() {
-  return active?.versions.find(entry => entry.revision === version)?.feedbackEmail;
+  return active?.versions.find(entry => entry.revision === version)?.feedbackEmail || project.feedbackEmail;
 }
 
 function prepareFeedbackEmail(lines) {
-  const subject = 'Žerotínova · ' + active.finalName.slice(0, 2) + ' · ' + active.id + ' · verze ' + version;
+  const subject = project.city + ' · ' + project.label + ' · ' + active.finalName.slice(0, 2) + ' · ' + active.id + ' · verze ' + version;
   const body = ['Dobrý den,', '', ...lines].join('\n');
   const link = document.createElement('a');
   link.href = 'mailto:' + feedbackEmail() + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
@@ -292,7 +309,7 @@ function showRecords() {
     total += Number(accepted);
     button.setAttribute('aria-label', entry.title + ' · ' + entry.id + (accepted ? ' · schváleno' : ''));
   }
-  el('progress').hidden = !notesReady;
+  el('progress').hidden = !notesReady || Boolean(project.feedbackEmail);
   el('progress').textContent = total + ' z ' + manifest.photos.length + ' schváleno';
   el('retry').hidden = !notesError;
   updatePointLabels();
@@ -300,6 +317,7 @@ function showRecords() {
 }
 
 async function loadNotes() {
+  if (project.feedbackEmail) { records = []; notesReady = true; notesError = false; showRecords(); return; }
   const request = ++notesRequest;
   try {
     const data = await notesAPI();
@@ -513,7 +531,7 @@ async function showSlide(selection, number) {
     pendingId = draft?.point && !draft?.points ? null : draft?.id || null;
     highlighted = null;
     el('before').src = before;
-    el('before').alt = active.title + ' · původní zimní snímek z dronu';
+    el('before').alt = active.title + ' · ' + project.beforeAlt;
     el('before').hidden = !afterFile;
     el('after').src = after;
     el('after').alt = active.title + (afterFile ? ' · po úpravě' : ' · originál');
@@ -557,7 +575,7 @@ el('next').onclick = () => move(1);
 el('versions').onchange = event => showSlide(active, Number(event.target.value));
 
 async function loadManifest() {
-  const response = await fetch('revize.json?t=' + Date.now(), { cache: 'no-store' });
+  const response = await fetch(project.manifest + '?t=' + Date.now(), { cache: 'no-store' });
   if (!response.ok) throw Error();
   return response.json();
 }

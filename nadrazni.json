@@ -1,0 +1,647 @@
+{
+  "defaultPhoto": "RN_0575",
+  "completed": true,
+  "fullMediaBase": "https://raw.githubusercontent.com/frantisekdron/zerotinova-foto/570acb1578c2de1ce5b7833a22c1d6cf7f83df63/",
+  "photos": [
+    {
+      "id": "RN_0575",
+      "title": "Pohled na severovýchod · 31,2 m nad vzletem",
+      "before": "RN_0575-pred-nahled.bin",
+      "beforeDownload": "RN_0575-pred-dji.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "RN_0575-po-1-nahled.bin",
+          "download": "RN_0575-po-1-dji.bin"
+        }
+      ],
+      "originalName": "DJI_20261210143541_0575_D.jpg",
+      "finalName": "01_DJI_20261210143541_0575_D_upr.jpg",
+      "thumbnail": "RN_0575-nahled-1.bin"
+    },
+    {
+      "id": "RN_0556",
+      "title": "Pohled na jihozápad · 25,6 m nad vzletem",
+      "before": "RN_0556-pred-nahled.bin",
+      "beforeDownload": "RN_0556-pred-dji.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "RN_0556-po-1-nahled.bin",
+          "download": "RN_0556-po-1-dji.bin"
+        }
+      ],
+      "originalName": "DJI_20261210143302_0556_D.jpg",
+      "finalName": "02_DJI_20261210143302_0556_D_upr.jpg",
+      "thumbnail": "RN_0556-nahled-1.bin"
+    },
+    {
+      "id": "RN_0582",
+      "title": "Pohled na jihozápad · 7,1 m nad vzletem",
+      "before": "RN_0582-pred-nahled.bin",
+      "beforeDownload": "RN_0582-pred-dji.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "RN_0582-po-1-nahled.bin",
+          "download": "RN_0582-po-1-dji.bin"
+        }
+      ],
+      "originalName": "DJI_20261210143634_0582_D.jpg",
+      "finalName": "03_DJI_20261210143634_0582_D_upr.jpg",
+      "thumbnail": "RN_0582-nahled-1.bin"
+    },
+    {
+      "id": "RN_0565",
+      "title": "Pohled na jih · 34,4 m nad vzletem",
+      "before": "RN_0565-pred-nahled.bin",
+      "beforeDownload": "RN_0565-pred-dji.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "RN_0565-po-1-nahled.bin",
+          "download": "RN_0565-po-1-dji.bin"
+        }
+      ],
+      "originalName": "DJI_20261210143430_0565_D.jpg",
+      "finalName": "04_DJI_20261210143430_0565_D_upr.jpg",
+      "thumbnail": "RN_0565-nahled-1.bin"
+    },
+    {
+      "id": "RN_0598",
+      "title": "Pohled na jihovýchod · 28,5 m nad vzletem",
+      "before": "RN_0598-pred-nahled.bin",
+      "beforeDownload": "RN_0598-pred-dji.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "RN_0598-po-1-nahled.bin",
+          "download": "RN_0598-po-1-dji.bin"
+        }
+      ],
+      "originalName": "DJI_20261210143817_0598_D.jpg",
+      "finalName": "05_DJI_20261210143817_0598_D_upr.jpg",
+      "thumbnail": "RN_0598-nahled-1.bin"
+    },
+    {
+      "id": "RN_0599",
+      "title": "Pohled na jih · 64,4 m nad vzletem",
+      "before": "RN_0599-pred-nahled.bin",
+      "beforeDownload": "RN_0599-pred-dji.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "RN_0599-po-1-nahled.bin",
+          "download": "RN_0599-po-1-dji.bin"
+        }
+      ],
+      "originalName": "DJI_20261210144208_0599_D.jpg",
+      "finalName": "06_DJI_20261210144208_0599_D_upr.jpg",
+      "thumbnail": "RN_0599-nahled-1.bin"
+    },
+    {
+      "id": "RN_0577",
+      "title": "Pohled na sever · 22,5 m nad vzletem",
+      "before": "RN_0577-pred-nahled.bin",
+      "beforeDownload": "RN_0577-pred-dji.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "RN_0577-po-1-nahled.bin",
+          "download": "RN_0577-po-1-dji.bin"
+        }
+      ],
+      "originalName": "DJI_20261210143559_0577_D.jpg",
+      "finalName": "07_DJI_20261210143559_0577_D_upr.jpg",
+      "thumbnail": "RN_0577-nahled-1.bin"
+    },
+    {
+      "id": "RN_0570",
+      "title": "Pohled na východ · 36,6 m nad vzletem",
+      "before": "RN_0570-pred-nahled.bin",
+      "beforeDownload": "RN_0570-pred-dji.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "RN_0570-po-1-nahled.bin",
+          "download": "RN_0570-po-1-dji.bin"
+        }
+      ],
+      "originalName": "DJI_20261210143507_0570_D.jpg",
+      "finalName": "08_DJI_20261210143507_0570_D_upr.jpg",
+      "thumbnail": "RN_0570-nahled-1.bin"
+    },
+    {
+      "id": "RN_0561",
+      "title": "Pohled na jih · 38,6 m nad vzletem",
+      "before": "RN_0561-pred-nahled.bin",
+      "beforeDownload": "RN_0561-pred-dji.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "RN_0561-po-1-nahled.bin",
+          "download": "RN_0561-po-1-dji.bin"
+        }
+      ],
+      "originalName": "DJI_20261210143403_0561_D.jpg",
+      "finalName": "09_DJI_20261210143403_0561_D_upr.jpg",
+      "thumbnail": "RN_0561-nahled-1.bin"
+    },
+    {
+      "id": "RN_0588",
+      "title": "Pohled na východ · 14,3 m nad vzletem",
+      "before": "RN_0588-pred-nahled.bin",
+      "beforeDownload": "RN_0588-pred-dji.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "RN_0588-po-1-nahled.bin",
+          "download": "RN_0588-po-1-dji.bin"
+        }
+      ],
+      "originalName": "DJI_20261210143706_0588_D.jpg",
+      "finalName": "10_DJI_20261210143706_0588_D_upr.jpg",
+      "thumbnail": "RN_0588-nahled-1.bin"
+    },
+    {
+      "id": "RN_0593",
+      "title": "Pohled na sever · -19,2 m nad vzletem",
+      "before": "RN_0593-pred-nahled.bin",
+      "beforeDownload": "RN_0593-pred-dji.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "RN_0593-po-1-nahled.bin",
+          "download": "RN_0593-po-1-dji.bin"
+        }
+      ],
+      "originalName": "DJI_20261210143734_0593_D.jpg",
+      "finalName": "11_DJI_20261210143734_0593_D_upr.jpg",
+      "thumbnail": "RN_0593-nahled-1.bin"
+    },
+    {
+      "id": "RN_0600",
+      "title": "Pohled na jihozápad · 60,4 m nad vzletem",
+      "before": "RN_0600-pred-nahled.bin",
+      "beforeDownload": "RN_0600-pred-dji.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "RN_0600-po-1-nahled.bin",
+          "download": "RN_0600-po-1-dji.bin"
+        }
+      ],
+      "originalName": "DJI_20261210144217_0600_D.jpg",
+      "finalName": "12_DJI_20261210144217_0600_D_upr.jpg",
+      "thumbnail": "RN_0600-nahled-1.bin"
+    },
+    {
+      "id": "RN_0557",
+      "title": "Pohled na jihozápad · 36,7 m nad vzletem",
+      "before": "RN_0557-pred-nahled.bin",
+      "beforeDownload": "RN_0557-pred-dji.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "RN_0557-po-1-nahled.bin",
+          "download": "RN_0557-po-1-dji.bin"
+        }
+      ],
+      "originalName": "DJI_20261210143323_0557_D.jpg",
+      "finalName": "13_DJI_20261210143323_0557_D_upr.jpg",
+      "thumbnail": "RN_0557-nahled-1.bin"
+    },
+    {
+      "id": "RN_0558",
+      "title": "Pohled na jihozápad · 38,3 m nad vzletem",
+      "before": "RN_0558-pred-nahled.bin",
+      "beforeDownload": "RN_0558-pred-dji.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "RN_0558-po-1-nahled.bin",
+          "download": "RN_0558-po-1-dji.bin"
+        }
+      ],
+      "originalName": "DJI_20261210143341_0558_D.jpg",
+      "finalName": "14_DJI_20261210143341_0558_D_upr.jpg",
+      "thumbnail": "RN_0558-nahled-1.bin"
+    },
+    {
+      "id": "RN_0560",
+      "title": "Pohled na jih · 38,5 m nad vzletem",
+      "before": "RN_0560-pred-nahled.bin",
+      "beforeDownload": "RN_0560-pred-dji.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "RN_0560-po-1-nahled.bin",
+          "download": "RN_0560-po-1-dji.bin"
+        }
+      ],
+      "originalName": "DJI_20261210143355_0560_D.jpg",
+      "finalName": "15_DJI_20261210143355_0560_D_upr.jpg",
+      "thumbnail": "RN_0560-nahled-1.bin"
+    },
+    {
+      "id": "RN_0562",
+      "title": "Pohled na jih · 38,3 m nad vzletem",
+      "before": "RN_0562-pred-nahled.bin",
+      "beforeDownload": "RN_0562-pred-dji.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "RN_0562-po-1-nahled.bin",
+          "download": "RN_0562-po-1-dji.bin"
+        }
+      ],
+      "originalName": "DJI_20261210143411_0562_D.jpg",
+      "finalName": "16_DJI_20261210143411_0562_D_upr.jpg",
+      "thumbnail": "RN_0562-nahled-1.bin"
+    },
+    {
+      "id": "RN_0564",
+      "title": "Pohled na jih · 34,4 m nad vzletem",
+      "before": "RN_0564-pred-nahled.bin",
+      "beforeDownload": "RN_0564-pred-dji.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "RN_0564-po-1-nahled.bin",
+          "download": "RN_0564-po-1-dji.bin"
+        }
+      ],
+      "originalName": "DJI_20261210143422_0564_D.jpg",
+      "finalName": "17_DJI_20261210143422_0564_D_upr.jpg",
+      "thumbnail": "RN_0564-nahled-1.bin"
+    },
+    {
+      "id": "RN_0566",
+      "title": "Pohled na jihovýchod · 34,1 m nad vzletem",
+      "before": "RN_0566-pred-nahled.bin",
+      "beforeDownload": "RN_0566-pred-dji.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "RN_0566-po-1-nahled.bin",
+          "download": "RN_0566-po-1-dji.bin"
+        }
+      ],
+      "originalName": "DJI_20261210143439_0566_D.jpg",
+      "finalName": "18_DJI_20261210143439_0566_D_upr.jpg",
+      "thumbnail": "RN_0566-nahled-1.bin"
+    },
+    {
+      "id": "RN_0568",
+      "title": "Pohled na východ · 36,7 m nad vzletem",
+      "before": "RN_0568-pred-nahled.bin",
+      "beforeDownload": "RN_0568-pred-dji.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "RN_0568-po-1-nahled.bin",
+          "download": "RN_0568-po-1-dji.bin"
+        }
+      ],
+      "originalName": "DJI_20261210143503_0568_D.jpg",
+      "finalName": "19_DJI_20261210143503_0568_D_upr.jpg",
+      "thumbnail": "RN_0568-nahled-1.bin"
+    },
+    {
+      "id": "RN_0569",
+      "title": "Pohled na východ · 36,6 m nad vzletem",
+      "before": "RN_0569-pred-nahled.bin",
+      "beforeDownload": "RN_0569-pred-dji.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "RN_0569-po-1-nahled.bin",
+          "download": "RN_0569-po-1-dji.bin"
+        }
+      ],
+      "originalName": "DJI_20261210143505_0569_D.jpg",
+      "finalName": "20_DJI_20261210143505_0569_D_upr.jpg",
+      "thumbnail": "RN_0569-nahled-1.bin"
+    },
+    {
+      "id": "RN_0571",
+      "title": "Pohled na východ · 31,9 m nad vzletem",
+      "before": "RN_0571-pred-nahled.bin",
+      "beforeDownload": "RN_0571-pred-dji.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "RN_0571-po-1-nahled.bin",
+          "download": "RN_0571-po-1-dji.bin"
+        }
+      ],
+      "originalName": "DJI_20261210143515_0571_D.jpg",
+      "finalName": "21_DJI_20261210143515_0571_D_upr.jpg",
+      "thumbnail": "RN_0571-nahled-1.bin"
+    },
+    {
+      "id": "RN_0572",
+      "title": "Pohled na východ · 31,9 m nad vzletem",
+      "before": "RN_0572-pred-nahled.bin",
+      "beforeDownload": "RN_0572-pred-dji.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "RN_0572-po-1-nahled.bin",
+          "download": "RN_0572-po-1-dji.bin"
+        }
+      ],
+      "originalName": "DJI_20261210143524_0572_D.jpg",
+      "finalName": "22_DJI_20261210143524_0572_D_upr.jpg",
+      "thumbnail": "RN_0572-nahled-1.bin"
+    },
+    {
+      "id": "RN_0573",
+      "title": "Pohled na severovýchod · 31,2 m nad vzletem",
+      "before": "RN_0573-pred-nahled.bin",
+      "beforeDownload": "RN_0573-pred-dji.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "RN_0573-po-1-nahled.bin",
+          "download": "RN_0573-po-1-dji.bin"
+        }
+      ],
+      "originalName": "DJI_20261210143535_0573_D.jpg",
+      "finalName": "23_DJI_20261210143535_0573_D_upr.jpg",
+      "thumbnail": "RN_0573-nahled-1.bin"
+    },
+    {
+      "id": "RN_0574",
+      "title": "Pohled na severovýchod · 31,2 m nad vzletem",
+      "before": "RN_0574-pred-nahled.bin",
+      "beforeDownload": "RN_0574-pred-dji.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "RN_0574-po-1-nahled.bin",
+          "download": "RN_0574-po-1-dji.bin"
+        }
+      ],
+      "originalName": "DJI_20261210143539_0574_D.jpg",
+      "finalName": "24_DJI_20261210143539_0574_D_upr.jpg",
+      "thumbnail": "RN_0574-nahled-1.bin"
+    },
+    {
+      "id": "RN_0576",
+      "title": "Pohled na sever · 26,1 m nad vzletem",
+      "before": "RN_0576-pred-nahled.bin",
+      "beforeDownload": "RN_0576-pred-dji.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "RN_0576-po-1-nahled.bin",
+          "download": "RN_0576-po-1-dji.bin"
+        }
+      ],
+      "originalName": "DJI_20261210143550_0576_D.jpg",
+      "finalName": "25_DJI_20261210143550_0576_D_upr.jpg",
+      "thumbnail": "RN_0576-nahled-1.bin"
+    },
+    {
+      "id": "RN_0578",
+      "title": "Pohled na severozápad · 15,8 m nad vzletem",
+      "before": "RN_0578-pred-nahled.bin",
+      "beforeDownload": "RN_0578-pred-dji.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "RN_0578-po-1-nahled.bin",
+          "download": "RN_0578-po-1-dji.bin"
+        }
+      ],
+      "originalName": "DJI_20261210143608_0578_D.jpg",
+      "finalName": "26_DJI_20261210143608_0578_D_upr.jpg",
+      "thumbnail": "RN_0578-nahled-1.bin"
+    },
+    {
+      "id": "RN_0579",
+      "title": "Pohled na západ · 10,2 m nad vzletem",
+      "before": "RN_0579-pred-nahled.bin",
+      "beforeDownload": "RN_0579-pred-dji.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "RN_0579-po-1-nahled.bin",
+          "download": "RN_0579-po-1-dji.bin"
+        }
+      ],
+      "originalName": "DJI_20261210143616_0579_D.jpg",
+      "finalName": "27_DJI_20261210143616_0579_D_upr.jpg",
+      "thumbnail": "RN_0579-nahled-1.bin"
+    },
+    {
+      "id": "RN_0581",
+      "title": "Pohled na západ · 12,0 m nad vzletem",
+      "before": "RN_0581-pred-nahled.bin",
+      "beforeDownload": "RN_0581-pred-dji.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "RN_0581-po-1-nahled.bin",
+          "download": "RN_0581-po-1-dji.bin"
+        }
+      ],
+      "originalName": "DJI_20261210143625_0581_D.jpg",
+      "finalName": "28_DJI_20261210143625_0581_D_upr.jpg",
+      "thumbnail": "RN_0581-nahled-1.bin"
+    },
+    {
+      "id": "RN_0583",
+      "title": "Pohled na jih · -4,8 m nad vzletem",
+      "before": "RN_0583-pred-nahled.bin",
+      "beforeDownload": "RN_0583-pred-dji.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "RN_0583-po-1-nahled.bin",
+          "download": "RN_0583-po-1-dji.bin"
+        }
+      ],
+      "originalName": "DJI_20261210143641_0583_D.jpg",
+      "finalName": "29_DJI_20261210143641_0583_D_upr.jpg",
+      "thumbnail": "RN_0583-nahled-1.bin"
+    },
+    {
+      "id": "RN_0585",
+      "title": "Pohled na jih · -5,5 m nad vzletem",
+      "before": "RN_0585-pred-nahled.bin",
+      "beforeDownload": "RN_0585-pred-dji.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "RN_0585-po-1-nahled.bin",
+          "download": "RN_0585-po-1-dji.bin"
+        }
+      ],
+      "originalName": "DJI_20261210143648_0585_D.jpg",
+      "finalName": "30_DJI_20261210143648_0585_D_upr.jpg",
+      "thumbnail": "RN_0585-nahled-1.bin"
+    },
+    {
+      "id": "RN_0586",
+      "title": "Pohled na jihovýchod · -6,7 m nad vzletem",
+      "before": "RN_0586-pred-nahled.bin",
+      "beforeDownload": "RN_0586-pred-dji.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "RN_0586-po-1-nahled.bin",
+          "download": "RN_0586-po-1-dji.bin"
+        }
+      ],
+      "originalName": "DJI_20261210143654_0586_D.jpg",
+      "finalName": "31_DJI_20261210143654_0586_D_upr.jpg",
+      "thumbnail": "RN_0586-nahled-1.bin"
+    },
+    {
+      "id": "RN_0587",
+      "title": "Pohled na jihovýchod · -1,3 m nad vzletem",
+      "before": "RN_0587-pred-nahled.bin",
+      "beforeDownload": "RN_0587-pred-dji.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "RN_0587-po-1-nahled.bin",
+          "download": "RN_0587-po-1-dji.bin"
+        }
+      ],
+      "originalName": "DJI_20261210143658_0587_D.jpg",
+      "finalName": "32_DJI_20261210143658_0587_D_upr.jpg",
+      "thumbnail": "RN_0587-nahled-1.bin"
+    },
+    {
+      "id": "RN_0589",
+      "title": "Pohled na severovýchod · 2,0 m nad vzletem",
+      "before": "RN_0589-pred-nahled.bin",
+      "beforeDownload": "RN_0589-pred-dji.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "RN_0589-po-1-nahled.bin",
+          "download": "RN_0589-po-1-dji.bin"
+        }
+      ],
+      "originalName": "DJI_20261210143713_0589_D.jpg",
+      "finalName": "33_DJI_20261210143713_0589_D_upr.jpg",
+      "thumbnail": "RN_0589-nahled-1.bin"
+    },
+    {
+      "id": "RN_0590",
+      "title": "Pohled na severovýchod · -8,0 m nad vzletem",
+      "before": "RN_0590-pred-nahled.bin",
+      "beforeDownload": "RN_0590-pred-dji.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "RN_0590-po-1-nahled.bin",
+          "download": "RN_0590-po-1-dji.bin"
+        }
+      ],
+      "originalName": "DJI_20261210143718_0590_D.jpg",
+      "finalName": "34_DJI_20261210143718_0590_D_upr.jpg",
+      "thumbnail": "RN_0590-nahled-1.bin"
+    },
+    {
+      "id": "RN_0591",
+      "title": "Pohled na severovýchod · -7,5 m nad vzletem",
+      "before": "RN_0591-pred-nahled.bin",
+      "beforeDownload": "RN_0591-pred-dji.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "RN_0591-po-1-nahled.bin",
+          "download": "RN_0591-po-1-dji.bin"
+        }
+      ],
+      "originalName": "DJI_20261210143723_0591_D.jpg",
+      "finalName": "35_DJI_20261210143723_0591_D_upr.jpg",
+      "thumbnail": "RN_0591-nahled-1.bin"
+    },
+    {
+      "id": "RN_0592",
+      "title": "Pohled na sever · -11,1 m nad vzletem",
+      "before": "RN_0592-pred-nahled.bin",
+      "beforeDownload": "RN_0592-pred-dji.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "RN_0592-po-1-nahled.bin",
+          "download": "RN_0592-po-1-dji.bin"
+        }
+      ],
+      "originalName": "DJI_20261210143731_0592_D.jpg",
+      "finalName": "36_DJI_20261210143731_0592_D_upr.jpg",
+      "thumbnail": "RN_0592-nahled-1.bin"
+    },
+    {
+      "id": "RN_0594",
+      "title": "Pohled na severozápad · -15,5 m nad vzletem",
+      "before": "RN_0594-pred-nahled.bin",
+      "beforeDownload": "RN_0594-pred-dji.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "RN_0594-po-1-nahled.bin",
+          "download": "RN_0594-po-1-dji.bin"
+        }
+      ],
+      "originalName": "DJI_20261210143741_0594_D.jpg",
+      "finalName": "37_DJI_20261210143741_0594_D_upr.jpg",
+      "thumbnail": "RN_0594-nahled-1.bin"
+    },
+    {
+      "id": "RN_0595",
+      "title": "Pohled na severozápad · -15,8 m nad vzletem",
+      "before": "RN_0595-pred-nahled.bin",
+      "beforeDownload": "RN_0595-pred-dji.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "RN_0595-po-1-nahled.bin",
+          "download": "RN_0595-po-1-dji.bin"
+        }
+      ],
+      "originalName": "DJI_20261210143745_0595_D.jpg",
+      "finalName": "38_DJI_20261210143745_0595_D_upr.jpg",
+      "thumbnail": "RN_0595-nahled-1.bin"
+    },
+    {
+      "id": "RN_0596",
+      "title": "Pohled na západ · -11,1 m nad vzletem",
+      "before": "RN_0596-pred-nahled.bin",
+      "beforeDownload": "RN_0596-pred-dji.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "RN_0596-po-1-nahled.bin",
+          "download": "RN_0596-po-1-dji.bin"
+        }
+      ],
+      "originalName": "DJI_20261210143755_0596_D.jpg",
+      "finalName": "39_DJI_20261210143755_0596_D_upr.jpg",
+      "thumbnail": "RN_0596-nahled-1.bin"
+    },
+    {
+      "id": "RN_0597",
+      "title": "Pohled na jihovýchod · 15,0 m nad vzletem",
+      "before": "RN_0597-pred-nahled.bin",
+      "beforeDownload": "RN_0597-pred-dji.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "RN_0597-po-1-nahled.bin",
+          "download": "RN_0597-po-1-dji.bin"
+        }
+      ],
+      "originalName": "DJI_20261210143809_0597_D.jpg",
+      "finalName": "40_DJI_20261210143809_0597_D_upr.jpg",
+      "thumbnail": "RN_0597-nahled-1.bin"
+    }
+  ]
+}
