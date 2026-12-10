@@ -23,6 +23,17 @@
       "beforeAlt": "původní snímek z dronu",
       "feedbackEmail": "honza@frantisekdron.cz",
       "intro": "Porovnejte původní záběr se světelnou úpravou. Obloha je upravená jen tam, kde ji zachytil dron. Posunutím čáry prohlédnete rozdíl. Každou fotku si můžete stáhnout v plném rozlišení."
+    },
+    {
+      "id": "pozemek",
+      "city": "Roztoky",
+      "name": "Pozemek č. 894",
+      "label": "Pozemek č. 894",
+      "manifest": "pozemek.json",
+      "beforeLabel": "Originál",
+      "beforeAlt": "původní snímek z dronu",
+      "feedbackEmail": "honza@frantisekdron.cz",
+      "intro": "Posuvníkem porovnáte původní snímek se světelnou a barevnou úpravou. Modrý nádech jsme zmírnili a vzhled sladili s Nádražní. U každé fotografie si můžete označit místo k připomínce a stáhnout JPG v plném rozlišení."
     }
   ]
 }
